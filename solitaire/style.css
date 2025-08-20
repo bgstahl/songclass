@@ -1,0 +1,19 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  margin: 50px;
+  background-color: #1b1b2f;
+  color: #fff;
+}
+input, button {
+  padding: 10px;
+  margin: 5px;
+  font-size: 1em;
+}
+button {
+  cursor: pointer;
+}
+p {
+  font-style: italic;
+  margin-top: 20px;
+}
